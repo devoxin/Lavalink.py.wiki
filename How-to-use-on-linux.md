@@ -7,8 +7,11 @@ Run in terminal `sudo yum install java-1.8.0-openjdk`
 `wget https://ci.fredboat.com/repository/download/Lavalink_Build/2298:id/Lavalink.jar?guest=1`
 
 # Editing state.py in the local Discord install
-Run in terminal `python3.6 -m site` after running that you should see multiple file locations listed, find the one that looks like `/usr/local/lib/python3.6/dist-packages` or `/usr/local/lib/python3.6/site-packages` then run in terminal `sudo nano state.py` Goto line 791 and make it look like this 
-```
+Run the command `python3.6 -m site` - when the command has completed you'll notice multiple file locations displayed, make a note of the last entry (which will probably look like `/dist-packages` or `/site-packages`)
+
+Enter `sudo nano state.py` and scroll to line 791, and edit it to look like the following:
+
+```python
 def parse_voice_server_update(self, data):
     self.dispatch('voice_server_update', data)
         
