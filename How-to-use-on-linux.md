@@ -9,7 +9,7 @@ Run in terminal `sudo yum install java-1.8.0-openjdk`
 # Editing state.py in the local Discord install
 Run the command `python3.6 -m site` - when the command has completed you'll notice multiple file locations displayed, make a note of the last entry (which will probably look like `/dist-packages` or `/site-packages`)
 
-Enter `sudo nano state.py` and scroll to line 791, and edit it to look like the following:
+Enter `sudo nano <site/dist-packages location>/discord/state.py` and scroll to line 791, and edit it to look like the following:
 
 ```python
 def parse_voice_server_update(self, data):
