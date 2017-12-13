@@ -1,4 +1,3 @@
-# Lavalink.py Teardown
 __All the functions and parameters of each public object, explained.__
 
 ## Parameters
