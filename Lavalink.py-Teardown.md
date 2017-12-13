@@ -5,6 +5,7 @@ __All the functions and parameters of each public object, explained.__
 
 ### Client
 | Parameter | Type | Description | Default |
+| --- | --- | --- | --- |
 | bot | Bot/AutoSharedBot | The bot/client that lavalink.py will be used with. | None |
 | shard_count | number | Amount of shards the bot has | 1 |
 | password | string | The password of the lavalink server | None |
